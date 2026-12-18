@@ -10,7 +10,7 @@
 
 **GeoGen AI** turns natural-language travel and routing queries into structured, grounded, and actionable trip dossiers with live road geometry across India. It integrates **Mapbox GL JS** for real spatial route geometry and turn-by-turn navigation handoff to Google Maps, **Google Gemini** for intelligent chat assistance and itinerary synthesis, an **NLP aspect review pipeline**, and vector PDF export.
 
-🚀 **Live Public App:** [https://yash-chavan-29.github.io/geogen-ai/](https://yash-chavan-29.github.io/geogen-ai/)
+🚀 **Live Public App:** [https://github.com/bhumikamparagaonkar-design/geogen-ai.git/](https://github.com/bhumikamparagaonkar-design/geogen-ai.git/)
 
 ---
 
