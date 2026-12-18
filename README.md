@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # GeoGen AI — Real-Time Spatial Trip & Location Intelligence Platform
 
 [![Live App](https://img.shields.io/badge/Live%20Demo-GitHub%20Pages-10B981?style=for-the-badge&logo=githubpages&logoColor=white)](https://yash-chavan-29.github.io/geogen-ai/)
@@ -230,3 +231,7 @@ When presenting this project to an examiner or evaluator:
    - Explicitly distinguishes user-provided budgets, provider-sourced prices, and AI-estimated costs.
 4. **Export Capability:**
    - Compiles vector PDF dossiers using ReportLab, respecting user-selected module inclusions.
+=======
+# geogen-ai
+geogen-ai
+>>>>>>> 0a849275d222425ec5c8ba5d41206c34746f7341
